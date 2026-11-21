@@ -23,6 +23,8 @@ from typing import Any, Iterable
 
 try:
     import yaml
+import utils.transport
+import utils.session
 except ImportError:
     sys.stderr.write("ERROR: PyYAML is required. Install with: pip install pyyaml\n")
     sys.exit(2)
